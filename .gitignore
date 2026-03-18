@@ -1,0 +1,15 @@
+# File extensions
+.csv
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+config.py
+# Virtual environments
+.venv
+# Miscilaneous files
+.python-version
+.toml
+requirements.txt
